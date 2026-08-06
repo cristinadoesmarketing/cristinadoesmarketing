@@ -13,6 +13,7 @@ Most of what I build now runs on Claude Code. Custom agents and skills for the g
 - [morning-briefing](https://github.com/cristinadoesmarketing/morning-briefing) puts your inbox, logs, accounts and deadlines on one screen and drafts the replies you owe people.
 - [week-planner](https://github.com/cristinadoesmarketing/week-planner) checks what you actually did last week against what you said you'd do, then argues with your plan for the next one.
 - [comms-coach](https://github.com/cristinadoesmarketing/comms-coach) reads the emails you actually sent this week and shows you where you sound junior.
+- [daily-log](https://github.com/cristinadoesmarketing/daily-log) reconstructs what you actually did today, including the thing you promised someone at 4pm and forgot.
 
 I run all three on myself every week.
 
