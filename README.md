@@ -15,6 +15,6 @@ Most of what I build now runs on Claude Code. Custom agents and skills for the g
 - [comms-coach](https://github.com/cristinadoesmarketing/comms-coach) reads the emails you actually sent this week and shows you where you sound junior.
 - [daily-log](https://github.com/cristinadoesmarketing/daily-log) reconstructs what you actually did today, including the thing you promised someone at 4pm and forgot.
 
-I run all three on myself every week.
+I run all four on myself, weekly or daily.
 
 **Find me:** [cristinasebe.com](https://cristinasebe.com) · [LinkedIn](https://linkedin.com/in/cristinasebe)
