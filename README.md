@@ -8,4 +8,12 @@ I'm open to full-time growth roles. I also take fractional work.
 
 Most of what I build now runs on Claude Code. Custom agents and skills for the growth work I'd otherwise do by hand: landing page teardowns, copy audits, experiment design, outreach. Right now I'm building a tool that reads a landing page and tells you why it isn't converting.
 
+**Skills I've published**, all free, all one command to install:
+
+- [morning-briefing](https://github.com/cristinadoesmarketing/morning-briefing) puts your inbox, logs, accounts and deadlines on one screen and drafts the replies you owe people.
+- [week-planner](https://github.com/cristinadoesmarketing/week-planner) checks what you actually did last week against what you said you'd do, then argues with your plan for the next one.
+- [comms-coach](https://github.com/cristinadoesmarketing/comms-coach) reads the emails you actually sent this week and shows you where you sound junior.
+
+I run all three on myself every week.
+
 **Find me:** [cristinasebe.com](https://cristinasebe.com) · [LinkedIn](https://linkedin.com/in/cristinasebe)
